@@ -31,7 +31,7 @@
         <activity
             android:name=".ui.QuickLookSettingsActivity"
             android:exported="true"
-            android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+            android:theme="@style/Theme.AxQuickLook">
             <intent-filter>
                 <action android:name="com.android.axion.quicklook.SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
